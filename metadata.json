@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Shorts Creator AI",
+  "description": "Crea e monta YouTube Shorts e reels con timeline, sticker, filtri, transizioni ed esportazione AVI/MP3. Include assistente vocale AI e ricerca web in tempo reale.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
