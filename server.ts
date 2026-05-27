@@ -195,6 +195,8 @@ Le ricerche correlate mostrano che i contenuti dinamici, con forti hook visivi n
 });
 
 // Setup Vite Dev Server / Static deployment fallback
+export default app;
+
 async function run() {
   if (process.env.NODE_ENV !== "production") {
     const vite = await createViteServer({
@@ -215,4 +217,6 @@ async function run() {
   });
 }
 
-run();
+if (!process.env.VERCEL) {
+  run();
+}
